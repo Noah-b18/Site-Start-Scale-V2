@@ -1,0 +1,37 @@
+.n1-don, .n2-don{
+    text-align: center;
+}
+.n2-don{
+	padding-top: 70px;
+	padding-bottom: 110px;
+	background-color: var(--bleu-fonce);
+}
+.n2-don p{
+	color: white;
+}
+.don .m-subtitle{
+	color: white;
+}
+.don .s-subtitle{
+	color: var(--vert);
+	margin-top: 20px;
+	margin-bottom: 30px;
+}
+
+.wrap{
+    display: flex;
+    justify-content: center;
+}
+.wrap .btn{
+	margin-top: 50px;
+	background-color: #0e6ace;
+	color: white;
+	padding: 12px 20px;
+	font-weight: 550;
+	font-size: 1.5rem;
+	transition: all 0.3s ease-out;
+}
+.wrap .btn:hover{
+	background-color: #004188;
+	color: white;
+}

@@ -1,0 +1,65 @@
+.programme-steps-section {
+    background: linear-gradient(120deg, #004188 60%, #0e6ace 100%);
+    padding: 70px 0 70px 0;
+}
+
+.programme-steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.programme-step {
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0px 4px 24px 0px rgba(0,65,136,0.08);
+    padding: 40px 28px;
+    flex: 1 1 300px;
+    max-width: 370px;
+    text-align: left;
+    transition: transform 0.18s, box-shadow 0.18s;
+    border: 2px solid transparent;
+}
+
+.programme-step:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0px 8px 32px 0px rgba(0,65,136,0.16);
+    border-color: #00ca72;
+}
+
+.programme-step h2 {
+    color: #0e6ace;
+    margin-bottom: 15px;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.programme-step p {
+    color: #333;
+    font-size: 16px;
+    line-height: 1.6em;
+}
+
+.transition-blanche {
+  background-color: hsla(211, 87%, 43%, 0.05);
+  padding: 70px 0 100px 0;
+}
+.transition-blanche div{
+    padding: 0 50px;
+}
+
+@media (max-width: 700px) {
+    .programme-steps {
+        flex-direction: column;
+        gap: 18px;
+    }
+    .programme-step {
+        max-width: 100%;
+        padding: 28px 10px;
+    }
+    .programme-step h2 {
+        font-size: 1.1rem;
+    }
+}
