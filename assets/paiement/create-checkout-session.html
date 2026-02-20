@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement Stripe Checkout – Start & Scale</title>
+    <link rel="icon" href="../../assets/images/logo-icon.png" type="image/png">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #004188;
+            margin-top: 0;
+        }
+        .warning {
+            background-color: #fff3cd;
+            border: 1px solid #ffc107;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+        code {
+            background-color: #f0f0f0;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: monospace;
+        }
+        .info-section {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+        h2 {
+            color: #333;
+            font-size: 18px;
+        }
+        ul {
+            color: #666;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>💳 Checkout Stripe – Conversion statique</h1>
+        
+        <div class="warning">
+            <strong>Cette page est une version statique.</strong> Le panier Stripe Checkout nécessite un serveur PHP pour fonctionner correctement.
+        </div>
+        
+        <h2>À propos de ce fichier</h2>
+        <p>
+            Le fichier <code>create-checkout-session.html</code> est un <strong>placeholder statique</strong> créé lors de la conversion de votre site PHP en HTML statique.
+            Il remplace l'original <code>create-checkout-session.php</code> qui créait les sessions de paiement Stripe.
+        </p>
+
+        <div class="info-section">
+            <h2>Fonctionnalité de ce endpoint</h2>
+            <p>
+                Cet endpoint créait une <strong>session Stripe Checkout</strong> permettant de :
+            </p>
+            <ul>
+                <li>💳 Accepter les paiements par carte bancaire</li>
+                <li>💰 Traiter les abonnements mensuels (50€/100€)</li>
+                <li>✔️ Rediriger après succès/annulation du paiement</li>
+                <li>🔐 Sécuriser les transactions via Stripe</li>
+            </ul>
+        </div>
+
+        <div class="info-section">
+            <h2>Paramètres originaux</h2>
+            <pre>Mode : payment (paiement unique, non abonnement récurrent)
+Devise : EUR (€)
+Montant : 2000 cents = 20€
+Produit : "Don"
+Méthodes : Carte bancaire (card)</pre>
+        </div>
+
+        <div class="info-section">
+            <h2>URLs de redirection (hardcoded)</h2>
+            <ul>
+                <li><strong>Succès :</strong> https://start-scale.fr/assets/paiement/success.html</li>
+                <li><strong>Annulation :</strong> https://start-scale.fr/assets/paiement/cancel.html</li>
+            </ul>
+        </div>
+
+        <div class="info-section">
+            <h2>Pour restaurer la fonctionnalité</h2>
+            <p>Pour que Checkout fonctione à nouveau, vous devez :</p>
+            <ol>
+                <li>Renommer ce fichier en <code>create-checkout-session.php</code></li>
+                <li>S'assurer que votre serveur exécute PHP</li>
+                <li>Installer la bibliothèque Stripe : <code>composer install</code></li>
+                <li>Configurer votre clé privée Stripe dans <code>config.php</code></li>
+                <li>Créer les pages <code>success.html</code> et <code>cancel.html</code> (ou .php)</li>
+                <li>Tester la création de sessions de paiement</li>
+            </ol>
+        </div>
+
+        <p style="color: #999; font-size: 14px; margin-top: 40px;">
+            Les boutons de paiement sur votre site continueront à afficher, mais ils redirigeront vers Stripe sans cet endpoint fonctionnel.
+        </p>
+    </div>
+</body>
+</html>

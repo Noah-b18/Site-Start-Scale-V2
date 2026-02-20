@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traitement du formulaire – Start & Scale</title>
+    <link rel="icon" href="../../assets/images/logo-icon.png" type="image/png">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #004188;
+            margin-top: 0;
+        }
+        .warning {
+            background-color: #fff3cd;
+            border: 1px solid #ffc107;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+        code {
+            background-color: #f0f0f0;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: monospace;
+        }
+        .info-section {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+        h2 {
+            color: #333;
+            font-size: 18px;
+        }
+        ul {
+            color: #666;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⚠️ Traitement du formulaire – Conversion statique</h1>
+        
+        <div class="warning">
+            <strong>Cette page est une version statique.</strong> Le traitement des formulaires nécessite un serveur PHP pour fonctionner correctement.
+        </div>
+        
+        <h2>À propos de ce fichier</h2>
+        <p>
+            Le fichier <code>send_mail.html</code> est un <strong>placeholder statique</strong> créé lors de la conversion de votre site PHP en HTML statique.
+            Il remplace l'original <code>send_mail.php</code> qui traitait les soumissions de formulaires.
+        </p>
+
+        <div class="info-section">
+            <h2>Types de formulaires traités</h2>
+            <ul>
+                <li><strong>Contact</strong> (form_type: "contact") – Formulaires de contact généraux</li>
+                <li><strong>Membre</strong> (form_type: "membre") – Demandes d'adhésion (gratuit)</li>
+                <li><strong>Mentor</strong> (form_type: "mentor") – Candidatures de mentorat</li>
+            </ul>
+        </div>
+
+        <div class="info-section">
+            <h2>Fonctionnalités requises côté serveur</h2>
+            <ul>
+                <li>✉️ Envoi d'emails via SMTP (PHPMailer)</li>
+                <li>📧 Configuration SMTP: smtp.ionos.fr:587</li>
+                <li>📎 Support des pièces jointes</li>
+                <li>✔️ Validation et nettoyage des données POST</li>
+                <li>📤 Réponse JSON pour les clients JavaScript</li>
+            </ul>
+        </div>
+
+        <div class="info-section">
+            <h2>Pour restaurer la fonctionnalité</h2>
+            <p>Pour que les formulaires fonctionnent à nouveau, vous devez :</p>
+            <ol>
+                <li>Renommer <code>send_mail.html</code> en <code>send_mail.php</code></li>
+                <li>S'assurer que votre serveur exécute PHP</li>
+                <li>Vérifier que PHPMailer est installé dans <code>vendor/</code></li>
+                <li>Configurer les identifiants email dans <code>config.php</code></li>
+                <li>Tester l'envoi SMTP</li>
+            </ol>
+        </div>
+
+        <p style="color: #999; font-size: 14px; margin-top: 40px;">
+            Les formulaires sur votre site continueront à afficher les champs de saisie, mais les données ne seront pas traitées sans un endpoint PHP fonctionnel.
+        </p>
+    </div>
+</body>
+</html>
