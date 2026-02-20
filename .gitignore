@@ -1,1 +1,26 @@
+# Vendor directories
+**/vendor/
 vendor/
+
+# Composer files (optional - keep these if needed for tracking)
+# composer.lock
+# composer.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.log
